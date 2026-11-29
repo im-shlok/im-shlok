@@ -52,7 +52,7 @@ Hey there! I'm Shlok, a CS student who loves turning ideas into code. I enjoy bu
   <table border="0">
     <tr>
       <td width="50%" align="center">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=im-shlok&theme=tokyonight&hide_border=true" alt="GitHub Stats" width="100%"/>
+        <img src="./profile/stats.svg" alt="GitHub Stats" width="100%"/>
       </td>
       <td width="50%" align="center">
         <img src="./profile/streak.svg" alt="GitHub Streak" width="100%"/>
